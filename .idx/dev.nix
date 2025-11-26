@@ -40,7 +40,6 @@
       };
       onStart = {
         start-db = "pg_ctl -D .idx/postgresql -l logfile start";
-        start-backend = "cd backend && npm start";
       };
     };
   };
